@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-what-patch"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "what-patch-compatible Debian patch-system detector (devscripts)"
+upstream = []
+
+[contract]
+provides = ["what-patch", "sigmaos-what-patch"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"
