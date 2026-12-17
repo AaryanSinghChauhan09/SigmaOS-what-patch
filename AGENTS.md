@@ -23,3 +23,7 @@ cargo fmt --check
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
 - Fidelity contract: byte-identical output/exit codes vs the reference
   devscripts implementation, including stderr diagnostics and quirks.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-what-patch-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
