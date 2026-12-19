@@ -1,6 +1,6 @@
 ---
 name: sigmaos-what-patch-maintenance
-description: Maintain SigmaOS-what-patch (system): what-patch-compatible Debian patch-system detector (devscripts)
+description: "Maintain SigmaOS-what-patch (system): what-patch-compatible Debian patch-system detector (devscripts)"
 ---
 
 # SigmaOS-what-patch Maintenance & Parity Skill
