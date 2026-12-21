@@ -4,7 +4,7 @@ what-patch-compatible Debian patch-system detector (devscripts)
 
 ## Overview
 
-`SigmaOS-what-patch` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-what-patch` — what-patch-compatible Debian patch-system detector (devscripts). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
