@@ -6,7 +6,7 @@ what-patch-compatible Debian patch-system detector (devscripts)
 
 SigmaOS-what-patch is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `what-patch` `sigmaos-what-patch`
+**Provides:** `what-patch`, `sigmaos-what-patch`
 
 **Depends on:** (none)
 
